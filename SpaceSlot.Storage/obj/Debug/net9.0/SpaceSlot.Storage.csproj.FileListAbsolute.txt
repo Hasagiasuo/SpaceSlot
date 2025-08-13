@@ -1,0 +1,17 @@
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Storage/obj/Debug/net9.0/SpaceSlot.Storage.csproj.AssemblyReference.cache
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Storage/obj/Debug/net9.0/SpaceSlot.Storage.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Storage/obj/Debug/net9.0/SpaceSlot.Storage.AssemblyInfoInputs.cache
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Storage/obj/Debug/net9.0/SpaceSlot.Storage.AssemblyInfo.cs
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Storage/obj/Debug/net9.0/SpaceSlot.Storage.csproj.CoreCompileInputs.cache
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Storage/bin/Debug/net9.0/SpaceSlot.Storage.deps.json
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Storage/bin/Debug/net9.0/SpaceSlot.Storage.dll
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Storage/bin/Debug/net9.0/SpaceSlot.Storage.pdb
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Storage/bin/Debug/net9.0/SpaceSlot.Domain.dll
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Storage/bin/Debug/net9.0/SpaceSlot.Domain.pdb
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Storage/obj/Debug/net9.0/SpaceSlo.F20D8545.Up2Date
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Storage/obj/Debug/net9.0/SpaceSlot.Storage.dll
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Storage/obj/Debug/net9.0/refint/SpaceSlot.Storage.dll
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Storage/obj/Debug/net9.0/SpaceSlot.Storage.pdb
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Storage/obj/Debug/net9.0/ref/SpaceSlot.Storage.dll
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Storage/bin/Debug/net9.0/SpaceSlot.Storage.runtimeconfig.json
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Storage/obj/Debug/net9.0/SpaceSlot.Storage.genruntimeconfig.cache

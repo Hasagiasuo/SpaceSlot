@@ -1,0 +1,6 @@
+@SpaceSlot.API_HostAddress = http://localhost:5114
+
+GET {{SpaceSlot.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

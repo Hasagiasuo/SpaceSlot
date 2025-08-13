@@ -1,0 +1,95 @@
+{
+  "version": 3,
+  "targets": {
+    "net9.0": {
+      "SpaceSlot.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/SpaceSlot.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/SpaceSlot.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SpaceSlot.Domain/1.0.0": {
+      "type": "project",
+      "path": "../SpaceSlot.Domain/SpaceSlot.Domain.csproj",
+      "msbuildProject": "../SpaceSlot.Domain/SpaceSlot.Domain.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net9.0": [
+      "SpaceSlot.Domain >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "/Users/dmitro/.nuget/packages/": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Application/SpaceSlot.Application.csproj",
+      "projectName": "SpaceSlot.Application",
+      "projectPath": "/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Application/SpaceSlot.Application.csproj",
+      "packagesPath": "/Users/dmitro/.nuget/packages/",
+      "outputPath": "/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Application/obj/",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "/Users/dmitro/.nuget/NuGet/NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net9.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "projectReferences": {
+            "/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Domain/SpaceSlot.Domain.csproj": {
+              "projectPath": "/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Domain/SpaceSlot.Domain.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net9.0": {
+        "targetAlias": "net9.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.303/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

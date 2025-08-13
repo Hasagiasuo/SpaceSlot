@@ -1,0 +1,15 @@
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Application/bin/Debug/net9.0/SpaceSlot.Application.deps.json
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Application/bin/Debug/net9.0/SpaceSlot.Application.dll
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Application/bin/Debug/net9.0/SpaceSlot.Application.pdb
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Application/bin/Debug/net9.0/SpaceSlot.Domain.dll
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Application/bin/Debug/net9.0/SpaceSlot.Domain.pdb
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Application/obj/Debug/net9.0/SpaceSlot.Application.csproj.AssemblyReference.cache
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Application/obj/Debug/net9.0/SpaceSlot.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Application/obj/Debug/net9.0/SpaceSlot.Application.AssemblyInfoInputs.cache
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Application/obj/Debug/net9.0/SpaceSlot.Application.AssemblyInfo.cs
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Application/obj/Debug/net9.0/SpaceSlot.Application.csproj.CoreCompileInputs.cache
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Application/obj/Debug/net9.0/SpaceSlo.49BAE2B9.Up2Date
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Application/obj/Debug/net9.0/SpaceSlot.Application.dll
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Application/obj/Debug/net9.0/refint/SpaceSlot.Application.dll
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Application/obj/Debug/net9.0/SpaceSlot.Application.pdb
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Application/obj/Debug/net9.0/ref/SpaceSlot.Application.dll

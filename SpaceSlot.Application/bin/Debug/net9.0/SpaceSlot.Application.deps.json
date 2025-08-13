@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "SpaceSlot.Application/1.0.0": {
+        "dependencies": {
+          "SpaceSlot.Domain": "1.0.0"
+        },
+        "runtime": {
+          "SpaceSlot.Application.dll": {}
+        }
+      },
+      "SpaceSlot.Domain/1.0.0": {
+        "runtime": {
+          "SpaceSlot.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SpaceSlot.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SpaceSlot.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,11 @@
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Domain/bin/Debug/net9.0/SpaceSlot.Domain.deps.json
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Domain/bin/Debug/net9.0/SpaceSlot.Domain.dll
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Domain/bin/Debug/net9.0/SpaceSlot.Domain.pdb
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Domain/obj/Debug/net9.0/SpaceSlot.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Domain/obj/Debug/net9.0/SpaceSlot.Domain.AssemblyInfoInputs.cache
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Domain/obj/Debug/net9.0/SpaceSlot.Domain.AssemblyInfo.cs
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Domain/obj/Debug/net9.0/SpaceSlot.Domain.csproj.CoreCompileInputs.cache
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Domain/obj/Debug/net9.0/SpaceSlot.Domain.dll
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Domain/obj/Debug/net9.0/refint/SpaceSlot.Domain.dll
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Domain/obj/Debug/net9.0/SpaceSlot.Domain.pdb
+/Users/dmitro/Data/cs/SpaceSlot/SpaceSlot.Domain/obj/Debug/net9.0/ref/SpaceSlot.Domain.dll
